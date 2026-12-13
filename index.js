@@ -526,4 +526,8 @@ client.on(Events.MessageReactionRemove, async (reaction, user) => {
   }
 });
 
+client.once(Events.ClientReady, readyClient => {
+  console.log(`Discord logged in as ${readyClient.user.tag}`);
+});
+
 client.login(process.env.TOKEN);
