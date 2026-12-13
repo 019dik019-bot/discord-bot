@@ -344,7 +344,8 @@ const CONFIG = {
     `通話が始まったみたいだね`,
 
   voiceEndMessage: (channel, durationText) =>
-    `通話が終わったみたいだね。${durationText}`,
+    `通話が終わったみたいだね。
+${durationText}`,
 };
 
 
