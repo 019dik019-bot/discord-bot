@@ -536,6 +536,8 @@ client.on(Events.MessageCreate, async message => {
     "1581278754913919008"
   ];
 
+  if (ignoredChannels.includes(message.channel.id)) return;
+
   const embeds = [];
 
   for (const item of CONFIG.keywordReplies) {
