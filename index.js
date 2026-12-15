@@ -416,7 +416,7 @@ const CONFIG = {
 
     {
       keywords: ["儚い","そんなこと","会えない","儚くない"],
-      reply: "見てこれ!えどこが！？　どこが儚くないかな！？",
+      reply: "見てこれ！えどこが！？　どこが儚くないかな！？",
       name: "河野ひより",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
       color: "#fa8333"
