@@ -327,7 +327,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["アジフライ","イカフライ","カキフライ","ポテトフライ","カツ","とんかつ","揚げ物","天ぷら"],
+      keywords: ["アジフライ","イカフライ","カキフライ","ポテトフライ","カツ","とんかつ","揚げ物"],
       reply: "衣を剥がしておいたわよ！",
       name: "花海咲季",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581616819641262080/GetspgQbsAAa2Fd_2.jpg?ex=6b1fc2f2&is=6b1e7172&hm=ab51cae6316e60178ed44df583007b577f2837e09dbd098895209e958d9c5e4e&",
