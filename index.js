@@ -179,7 +179,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["ばか","バカ","馬鹿"],
+      keywords: ["ばか","バカ","馬鹿","ばーか"],
       reply: "ばーかばーか",
       name: "七草にちか",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582431739416940755/2026-12-16_1.17.45.jpeg?ex=6b22b9e6&is=6b216866&hm=39f7526552c22502f43bd83be678f5732ca3dda7ed0c3c60a9e8267694789754&",
