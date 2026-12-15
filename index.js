@@ -91,7 +91,7 @@ const CONFIG = {
   },
     
     {
-      keywords: ["餃子", "ぎょうざ", "ギョウザ"],
+      keywords: ["餃子", "ぎょうざ", "ギョウザ","パリ"],
       reply: "餃子、パリッとさせたくて",
       name: "風野灯織",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581574619104813078/rectangle_large_type_2_c0d89a4f7359261d6312cf43521fee1c.jpeg?ex=6b1f9ba5&is=6b1e4a25&hm=6ca81abb6453c883b2af6c7783521ecc98a8d0fcca4457a4c687535033de4a10&",
@@ -99,7 +99,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["幸せ", "しあわせ", "あは〜","やは〜", "あはー","やはー"],
+      keywords: ["幸せ", "しあわせ", "あは〜","やは〜", "あはー","やはー","あは～","やは～"],
       reply: "今日も一日楽し〜く、しあわせ〜♡",
       name: "市川雛菜",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581577286401130606/idol_main_1-1.jpeg?ex=6b1f9e21&is=6b1e4ca1&hm=b13de15d1fcdb571a002dca9a5ec4045fea80a4758346002c738428492aae485&",
@@ -131,7 +131,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["とりあえず","ビール"],
+      keywords: ["とりあえず","ビール","生で"],
       reply: "とりあえず生で",
       name: "小宮果穂",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581589157111660576/55FA421C-2062-4A15-87A5-B635B706F98B_1_201_a.jpeg?ex=6b1fa92f&is=6b1e57af&hm=3c5983729bddf7b5373224257f73fa2927d080dcb6fd00d47f9ac356cb042b7b&",
@@ -155,7 +155,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["甜花ちゃん"],
+      keywords: ["甜花ちゃん","てんかちゃん"],
       reply: "甜花ちゃん！？",
       name: "大崎甘奈",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581596550587617320/hqdefault_2.jpg?ex=6b1fb012&is=6b1e5e92&hm=efa9e148a60d82faca742a0c4391d3608e34f5ce39dc5319b620c46ef17fa293&",
@@ -196,7 +196,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["海老","えび","エビ","揉め","もめ","Every moment!"],
+      keywords: ["海老","えび","エビ","揉め","もめ","Every moment","every moment","Every　moment","every　moment"],
       reply: "エビ揉め！",
       name: "illuminationSTARS",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581600332981473300/images-1_2.jpg?ex=6b1fb398&is=6b1e6218&hm=cb3ea09f12bacef02598c9ba6f8cf72ed4f6ebec8935bb3ccbe167026ce01a0c&",
@@ -268,7 +268,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["なんてない","でも","前提"],
+      keywords: ["なんてない","でもそ","前提"],
       reply: "でもそれは、前提だから。",
       name: "葛城リーリヤ",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581620281280303104/images-3_2.jpg?ex=6b1fc62c&is=6b1e74ac&hm=83d3d9b75eaeacf103f915dad3ec905378f84f67637cabd64331558a39b41959&",
@@ -517,6 +517,24 @@ client.on(Events.GuildMemberAdd, member => {
 // 🔥 自動返信（全部出す版）
 client.on(Events.MessageCreate, async message => {
   if (message.author.bot) return;
+
+    // 返信しないチャンネル
+  const ignoredChannels = [
+    //告知
+    "1496165420565266614"
+    //自己紹介
+    "1488909124375941201"
+    //各種連絡
+    "1490592261249957938"
+    //配布資料
+    "1578950998272245841"
+    //サークル企画
+    "1531547239737069686"
+    //会議場
+    "1579123303807848448"
+    //botキーワード募集
+    "1581278754913919008"
+  ];
 
   const embeds = [];
 
