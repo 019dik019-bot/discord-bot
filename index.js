@@ -61,15 +61,34 @@ const CONFIG = {
     },
 
     {
-      keywords: ["財布", "さいふ", "サイフ"],
-      reply: () =>
-      Math.random() < 0.1
-      ? "財布あるわ"
-      : "財布ないわ",
-      name: "浅倉透",
-      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581271589159444613/rectangle_large_type_2_8ddc5500278ef33aafd5fa86f479a2d7.jpeg?ex=6b1e816d&is=6b1d2fed&hm=4c87696dbdc0219a898c67cfa18372e8d1bf2c7223b2f6466bb17b756f14a6c2&",
-      color: "#50D0D0"
-    },
+  keywords: ["財布", "さいふ", "サイフ"],
+  reply: () => {
+    const r = Math.random() * 10;
+
+    if (r < 8) return {
+      text: "財布ないわ",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581271589159444613/rectangle_large_type_2_8ddc5500278ef33aafd5fa86f479a2d7.jpeg?ex=6b1e816d&is=6b1d2fed&hm=4c87696dbdc0219a898c67cfa18372e8d1bf2c7223b2f6466bb17b756f14a6c2&"
+    };
+
+    if (r < 9) return {
+      text: "財布あ、あ、ないわ",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581271589159444613/rectangle_large_type_2_8ddc5500278ef33aafd5fa86f479a2d7.jpeg?ex=6b1e816d&is=6b1d2fed&hm=4c87696dbdc0219a898c67cfa18372e8d1bf2c7223b2f6466bb17b756f14a6c2&"
+    };
+
+    if (r < 9.7) return {
+      text: "財布あるわ",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581271589159444613/rectangle_large_type_2_8ddc5500278ef33aafd5fa86f479a2d7.jpeg?ex=6b1e816d&is=6b1d2fed&hm=4c87696dbdc0219a898c67cfa18372e8d1bf2c7223b2f6466bb17b756f14a6c2&"
+    };
+
+    return {
+      text: "財布な、あるわ",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582439722981138585/1000056098.png?ex=6b22c156&is=6b216fd6&hm=55f9fab9910d06f0c88efb060e03874423077f20fee8646e9cf22aa93e182e74&"
+    };
+  },
+  name: "浅倉透",
+  icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581271589159444613/rectangle_large_type_2_8ddc5500278ef33aafd5fa86f479a2d7.jpeg?ex=6b1e816d&is=6b1d2fed&hm=4c87696dbdc0219a898c67cfa18372e8d1bf2c7223b2f6466bb17b756f14a6c2&",
+  color: "#50D0D0"
+  },
     
     {
       keywords: ["餃子", "ぎょうざ", "ギョウザ"],
@@ -80,7 +99,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["幸せ", "しあわせ", "あは〜"],
+      keywords: ["幸せ", "しあわせ", "あは〜","やは〜", "あはー","やはー"],
       reply: "今日も一日楽し〜く、しあわせ〜♡",
       name: "市川雛菜",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581577286401130606/idol_main_1-1.jpeg?ex=6b1f9e21&is=6b1e4ca1&hm=b13de15d1fcdb571a002dca9a5ec4045fea80a4758346002c738428492aae485&",
@@ -104,27 +123,11 @@ const CONFIG = {
     },
 
     {
-      keywords: ["牛丼", "ぎゅうどん","膳"],
-      reply: "出された膳はお客様の流れを止めぬよう…急ぎ…食する…",
-      name: "杜野凛世",
-      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581585759599722517/HY_pmn_bAAAyFxc_2.jpg?ex=6b1fa605&is=6b1e5485&hm=9aa228f7078fc953a45bb743bddde15b41ab40f245a448582cf48965bddfa675&",
-      color: "#89C3EB"
-    },
-
-    {
       keywords: ["ジョラゴン","智代子さん"],
       reply: "智代子さん……！ありがとう……！　オレ、やるよ……！",
       name: "ジョラゴン",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581586802899288185/HY_p-RQbcAAVr-__2.jpg?ex=6b1fa6fe&is=6b1e557e&hm=6d7acdf443da9ece97ddfe6df2c00051f9957f4aadb49a061652f47b903662d2&",
       color: "#b31b1b"
-    },
-
-    {
-      keywords: ["とりあえず","ビール"],
-      reply: "とりあえず生で",
-      name: "小宮果穂",
-      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581589157111660576/55FA421C-2062-4A15-87A5-B635B706F98B_1_201_a.jpeg?ex=6b1fa92f&is=6b1e57af&hm=3c5983729bddf7b5373224257f73fa2927d080dcb6fd00d47f9ac356cb042b7b&",
-      color: "#E5461C"
     },
 
     {
@@ -160,15 +163,48 @@ const CONFIG = {
     },
 
     {
+      keywords: ["牛丼","ぎゅうどん"],
+      reply: "わぁ！　牛丼！",
+      name: "桑山千雪",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582428104071192778/20190728115247.jpeg?ex=6b22b684&is=6b216504&hm=4bf486fe4cba0fbd22b910ed9f99c96f1e1c5b3ba823c80ebb5a5e1f5cbdff34&",
+      color: "#FBFAFA"
+    },
+
+    {
+      keywords: ["牛丼","ぎゅうどん","膳"],
+      reply: "出された膳はお客様の流れを止めぬよう…急ぎ…食する…",
+      name: "杜野凛世",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581585759599722517/HY_pmn_bAAAyFxc_2.jpg?ex=6b1fa605&is=6b1e5485&hm=9aa228f7078fc953a45bb743bddde15b41ab40f245a448582cf48965bddfa675&",
+      color: "#89C3EB"
+    },
+
+    {
+      keywords: ["ばか","バカ","馬鹿"],
+      reply: "ばーかばーか",
+      name: "七草にちか",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582431739416940755/2026-12-16_1.17.45.jpeg?ex=6b22b9e6&is=6b216866&hm=39f7526552c22502f43bd83be678f5732ca3dda7ed0c3c60a9e8267694789754&",
+      color: "#A5CFB6"
+    },
+
+    {
+      keywords: ["あほ","アホ","阿呆","阿保","まぬけ","マヌケ","間抜け"],
+      reply: "あほまぬけー！！",
+      name: "七草にちか",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582431739416940755/2026-12-16_1.17.45.jpeg?ex=6b22b9e6&is=6b216866&hm=39f7526552c22502f43bd83be678f5732ca3dda7ed0c3c60a9e8267694789754&",
+      color: "#A5CFB6"
+    },
+
+    {
       keywords: ["天気"],
       reply: "明日のお天気も晴れだね？",
       name: "お天気ヤクザ",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581597874410758244/LACM-14862.jpg?ex=6b1fb14d&is=6b1e5fcd&hm=32a39d854d25f525bfa52f1f7a9e1b8004ea09b730da43b25ca6e0fb016f56ea&",
-      color: "#FFA200"
+      color: "#FFA200",
+      channelId: "1581234081650319470"
     },
 
     {
-      keywords: ["海老","えび","エビ","揉め","もめ"],
+      keywords: ["海老","えび","エビ","揉め","もめ","Every moment!"],
       reply: "エビ揉め！",
       name: "illuminationSTARS",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581600332981473300/images-1_2.jpg?ex=6b1fb398&is=6b1e6218&hm=cb3ea09f12bacef02598c9ba6f8cf72ed4f6ebec8935bb3ccbe167026ce01a0c&",
@@ -176,7 +212,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["んご","ンゴ"],
+      keywords: ["ンゴ"],
       reply: "たべるんごー",
       name: "辻野あかり",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581591225067372574/2026-12-13_17.38.12.jpeg?ex=6b1fab1c&is=6b1e599c&hm=19ffc98a896a929e5aec61295c54968ebcf44c00196a09d9214d76342204cdda&",
@@ -200,7 +236,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["夕日","うるさい","ばか","バカ","馬鹿"],
+      keywords: ["夕日","うるさい"],
       reply: "A.うるさいよ、バカヤロー！",
       name: "藤田ことね",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581612624775221358/images-2_2.jpg?ex=6b1fbf0a&is=6b1e6d8a&hm=b1e0a1831abe3cb1ca553f9e6b46ed39bf235d2bebf79f1475ef500c1617afd3&",
@@ -208,7 +244,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["ナー","なー"],
+      keywords: ["ナー"],
       reply: "ナー",
       name: "藤田ことね",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581619342875951214/2463172789_2.jpg?ex=6b1fc54c&is=6b1e73cc&hm=fcb61716495d114cd961a080ef9aa129653ceef9b1eabdee65580d809611ce39&",
@@ -275,7 +311,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["まあ"],
+      keywords: ["まあ","まぁ"],
       reply: "まあ……",
       name: "秦谷美鈴",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581624734020276365/c0fc7cd7a7cebc8101672986218ed1908_2.jpg?ex=6b1fca51&is=6b1e78d1&hm=15a72acd4649fadd010d0a3e480bdbdbdb2aac555c80b7d8172654c2e98b9081&",
@@ -299,7 +335,7 @@ const CONFIG = {
     },
 
     {
-      keywords: ["アジフライ","イカフライ","カキフライ","ポテトフライ","カツ","とんかつ","揚げ物"],
+      keywords: ["アジフライ","イカフライ","カキフライ","ポテトフライ","カツ","とんかつ","揚げ物","天ぷら"],
       reply: "衣を剥がしておいたわよ！",
       name: "花海咲季",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581616819641262080/GetspgQbsAAa2Fd_2.jpg?ex=6b1fc2f2&is=6b1e7172&hm=ab51cae6316e60178ed44df583007b577f2837e09dbd098895209e958d9c5e4e&",
@@ -331,13 +367,68 @@ const CONFIG = {
     },
 
     {
-      keywords: ["夏","サマーマ"],
+      keywords: ["サマーマ"],
       reply: "サマーマ",
       name: "キミとセミブルー",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581627022902562826/images-4_2.jpg?ex=6b1fcc73&is=6b1e7af3&hm=9490456b101ba371e64231eb44549eaccbf2d46055a1c08402742396cc37ebc9&",
       color: "#00f7ff"
     },
 
+    {
+      keywords: ["儚い","そんなこと","会えない","儚くない"],
+      reply: "そんなことないだろ！どう見たって儚いだろ！明日にはもう会えなそうだろ！",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
+
+    {
+      keywords: ["儚い","そんなこと","会えない","儚くない"],
+      reply: "女の実家とされていた古民家に行ってももぬけの殻だろ！",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
+
+    {
+      keywords: ["儚い","そんなこと","会えない","儚くない"],
+      reply: "もうお前は！会えないだろう！！",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
+
+    {
+      keywords: ["儚い","そんなこと","会えない","儚くない"],
+      reply: "儚いよってだから　儚いんだってだから",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
+
+    {
+      keywords: ["儚い","そんなこと","会えない","儚くない"],
+      reply: "儚いよって　儚いの！",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
+
+    {
+      keywords: ["儚い","そんなこと","会えない","儚くない"],
+      reply: "ちょごめん見て！ねぇ！？どこが儚くない逆に！？",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
+
+    {
+      keywords: ["儚い","そんなこと","会えない","儚くない"],
+      reply: "見てこれ!えどこが！？　どこが儚くないかな！？",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
   ],
 
   voiceStartMessage: (channel) =>
@@ -390,24 +481,32 @@ client.on(Events.MessageCreate, async message => {
   const embeds = [];
 
   for (const item of CONFIG.keywordReplies) {
+    
+  　if (item.channelId && message.channel.id !== item.channelId) continue;
 
     const allMatch = item.match === "AND"
   ? item.keywords.every(word => message.content.includes(word))
   : item.keywords.some(word => message.content.includes(word));
 
     if (allMatch) {
-      const embed = new EmbedBuilder()
-        .setColor(item.color || '#00DCFF')
-        .setDescription(
-  typeof item.reply === "function" ? item.reply() : item.reply
-)
-        .setAuthor({
-          name: item.name,
-          iconURL: item.icon
-        });
+  const result = typeof item.reply === "function"
+    ? item.reply()
+    : item.reply;
 
-      embeds.push(embed);
-    }
+  const embed = new EmbedBuilder()
+    .setColor(item.color || '#00DCFF')
+    .setDescription(
+      typeof result === "string" ? result : result.text
+    )
+    .setAuthor({
+      name: item.name,
+      iconURL: typeof result === "string"
+        ? item.icon
+        : result.icon
+    });
+
+  embeds.push(embed);
+}
   }
 
   if (embeds.length === 0) return;
