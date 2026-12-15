@@ -311,7 +311,7 @@ const CONFIG = {
     },
     
     {
-      keywords: ["抵抗","無駄","嗜"],
+      keywords: ["抵抗","無駄","格闘技","嗜"],
       reply: "抵抗は無駄ですよ、格闘技を嗜んでいるので。",
       name: "有村麻央",
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1581622361336057978/picture_pc_65ab7131e63eb8d75de38a67dee82269.jpeg?ex=6b1fc81c&is=6b1e769c&hm=960257c39f858af26688deb97da6465256dc9abd04a7b7db127cb0abe128d814&",
