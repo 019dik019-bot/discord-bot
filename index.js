@@ -421,6 +421,54 @@ const CONFIG = {
       icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
       color: "#fa8333"
     },
+
+    {
+      keywords: ["ワザップ","ジョルノ","詐欺罪","器物損壊罪"],
+      reply: "あなたを詐欺罪と器物損壊罪で訴えます！理由はもちろんお分かりですね？",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
+
+    {
+      keywords: ["ワザップ","ジョルノ","詐欺罪","器物損壊罪"],
+      reply: "あなたが皆をこんなウラ技で騙し、セーブデータを破壊したからです！",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
+
+    {
+      keywords: ["ワザップ","ジョルノ","詐欺罪","器物損壊罪"],
+      reply: "覚悟の準備をしておいて下さい。",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
+
+    {
+      keywords: ["ワザップ","ジョルノ","詐欺罪","器物損壊罪"],
+      reply: "ちかいうちに訴えます。裁判も起こします。裁判所にも問答無用できてもらいます。",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
+
+    {
+      keywords: ["ワザップ","ジョルノ","詐欺罪","器物損壊罪"],
+      reply: "慰謝料の準備もしておいて下さい！貴方は犯罪者です！",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
+
+    {
+      keywords: ["ワザップ","ジョルノ","詐欺罪","器物損壊罪"],
+      reply: "刑務所にぶち込まれる楽しみにしておいて下さい！いいですね！",
+      name: "河野ひより",
+      icon: "https://cdn.discordapp.com/attachments/1581234081650319470/1582440397412638871/image.jpeg?ex=6b22c1f7&is=6b217077&hm=fcc6b612ec530a5ab378c6ed71e730d00c0cdd454383d77acff1f50e1a765305&",
+      color: "#fa8333"
+    },
   ],
 
   voiceStartMessage: (channel) =>
